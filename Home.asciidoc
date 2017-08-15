@@ -1,0 +1,3 @@
+Ideas:
+* Version cells with commits
+* Curve description language (https://github.com/0u812/nteract/issues/43)
